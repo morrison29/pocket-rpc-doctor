@@ -35,7 +35,7 @@ The project uses Pocket Public RPC as its primary endpoint.
 ### 1. Clone the repository
 
 ```bash
-git clone <https://github.com/morrison29/pocket-rpc-doctor.git>
+git clone https://github.com/morrison29/pocket-rpc-doctor.git
 cd pocket-rpc-doctor
 ```
 
