@@ -1,0 +1,34 @@
+{
+    "report_name": "Pocket RPC Doctor Diagnostic Report",
+    "generated_at_utc": "2026-12-12T19:24:05+00:00",
+    "endpoint": "https://eth.api.pocket.network",
+    "summary": {
+        "overall_success": false,
+        "http_status": 500,
+        "response_time_ms": 0.31
+    },
+    "validation": {
+        "http_success": false,
+        "json_valid": null,
+        "json_rpc_valid": null
+    },
+    "blockchain_response": null,
+    "errors": {
+        "general_error": "HTTP error: 500",
+        "json_rpc_error": null
+    },
+    "troubleshooting": {
+        "category": "HTTP Error",
+        "explanation": "The server returned HTTP status 500.",
+        "recommendation": "Check the endpoint availability and HTTP status."
+    },
+    "complete_diagnostic_results": {
+        "success": false,
+        "http_success": false,
+        "json_valid": null,
+        "json_rpc_valid": null,
+        "response_time": 0.31,
+        "http_status": 500,
+        "error": "HTTP error: 500"
+    }
+}

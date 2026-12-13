@@ -35,7 +35,7 @@ The project uses Pocket Public RPC as its primary endpoint.
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone <https://github.com/morrison29/pocket-rpc-doctor.git>
 cd pocket-rpc-doctor
 ```
 
@@ -131,3 +131,45 @@ Reports include:
 The goal is to make RPC troubleshooting easier for beginner Web3 developers by turning technical response errors into understandable diagnostic information and practical recommendations.
 
 Built as a Pocket Network ecosystem contribution.
+
+## Product Walkthrough
+
+Pocket RPC Doctor helps developers identify RPC connectivity and response issues through live testing and controlled simulations.
+
+### 1. Live RPC Test
+
+The tool sends a request to Pocket's public Ethereum RPC endpoint and checks the HTTP response, JSON validity, and JSON-RPC response.
+
+![Live RPC Success](screenshots/01-live-rpc-success.png)
+
+### 2. HTTP 500 Simulation
+
+Demonstrates how the tool identifies an HTTP server error and provides troubleshooting guidance.
+
+![HTTP 500 Simulation](screenshots/03-http-500.png)
+
+### 3. Invalid JSON Simulation
+
+Demonstrates how the tool detects an invalid JSON response even when the HTTP request succeeds.
+
+![Invalid JSON](screenshots/04-invalid-json.png)
+
+### 4. JSON-RPC Error Simulation
+
+Demonstrates how the tool identifies JSON-RPC application-level errors.
+
+![JSON-RPC Error](screenshots/02-json-rpc-error.png)
+
+### 5. Troubleshooting Assistant
+
+Provides an explanation of detected errors and practical recommendations.
+
+![Troubleshooting Assistant](screenshots/07-troubleshooting-assistant.png)
+
+### Diagnostic Report
+
+Users can download a JSON report containing diagnostic results, validation details, errors, and troubleshooting recommendations.
+
+Example report: `reports/06-http-500-diagnostic-report.json`
+
+> Note: HTTP 500, invalid JSON, and JSON-RPC error scenarios are controlled simulations. They do not represent actual failures of Pocket's public RPC infrastructure.
